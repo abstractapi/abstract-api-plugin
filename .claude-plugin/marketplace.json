@@ -1,0 +1,15 @@
+{
+  "name": "abstract-api",
+  "owner": {
+    "name": "Abstract API",
+    "url": "https://www.abstractapi.com"
+  },
+  "description": "Abstract API plugins for Claude Code: email, phone and IP lookups on your own Abstract API plan.",
+  "plugins": [
+    {
+      "name": "abstract-api",
+      "source": "./",
+      "description": "Check email addresses, phone numbers and IP addresses on your own Abstract API plan: deliverability, carrier and line type, location, VPN and risk signals."
+    }
+  ]
+}

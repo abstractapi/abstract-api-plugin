@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.abstractapi/mcp",
+  "title": "Abstract API: Email, Phone & IP",
+  "description": "Check email addresses, phone numbers and IP addresses on your Abstract API plan.",
+  "version": "1.0.0",
+  "websiteUrl": "https://docs.abstractapi.com/integrations/ai-assistants",
+  "repository": {
+    "url": "https://github.com/abstractapi/abstract-api-plugin",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://app.abstractapi.com/apple-touch-icon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.abstractapi.com/mcp"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "abstract-api",
+  "version": "1.0.0",
+  "description": "Check email addresses, phone numbers and IP addresses on your own Abstract API plan: deliverability, carrier and line type, location, VPN and risk signals.",
+  "author": {
+    "name": "Abstract API",
+    "email": "support@abstractapi.com"
+  },
+  "homepage": "https://docs.abstractapi.com/integrations/ai-assistants",
+  "repository": "https://github.com/abstractapi/abstract-api-plugin",
+  "license": "MIT",
+  "keywords": ["email-validation", "phone-validation", "ip-geolocation", "fraud", "mcp"],
+  "logo": "assets/logo.png"
+}
