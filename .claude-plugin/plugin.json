@@ -20,6 +20,7 @@
   ],
   "icon": "./assets/logo.png",
   "documentationUrl": "https://docs.abstractapi.com/integrations/ai-assistants",
+  "supportUrl": "https://docs.abstractapi.com/integrations/ai-assistants#support",
   "privacyPolicyUrl": "https://www.abstractapi.com/legal/legal#privacy",
   "termsOfServiceUrl": "https://www.abstractapi.com/legal/legal"
 }
