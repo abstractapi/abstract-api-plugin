@@ -1,0 +1,10 @@
+{
+  "name": "abstract-api",
+  "version": "1.0.0",
+  "description": "Check email addresses, phone numbers and IP addresses on your own Abstract API plan: deliverability, carrier and line type, location, VPN and risk signals.",
+  "mcpServers": {
+    "abstract-api": {
+      "httpUrl": "https://mcp.abstractapi.com/mcp"
+    }
+  }
+}
