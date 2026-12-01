@@ -7,7 +7,7 @@
     "name": "Abstract API",
     "email": "support@abstractapi.com"
   },
-  "homepage": "https://docs.abstractapi.com/integrations/ai-assistants",
+  "homepage": "https://www.abstractapi.com",
   "repository": "https://github.com/abstractapi/abstract-api-plugin",
   "license": "MIT",
   "keywords": ["email-validation", "phone-validation", "ip-geolocation", "fraud", "mcp"],
