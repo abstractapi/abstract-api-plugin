@@ -11,5 +11,5 @@
   "repository": "https://github.com/abstractapi/abstract-api-plugin",
   "license": "MIT",
   "keywords": ["email-validation", "phone-validation", "ip-geolocation", "fraud", "mcp"],
-  "logo": "assets/logo.png"
+  "logo": "assets/logo.svg"
 }
