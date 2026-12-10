@@ -63,8 +63,10 @@ You can disconnect at any time in your agent's settings. A connection also ends 
 
 | File | Used by |
 |---|---|
-| `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json`, `.mcp.json` | Claude Code plugin and its marketplace |
-| `.cursor-plugin/plugin.json`, `mcp.json` | Cursor plugin |
+| `plugins/claude/` | Claude Code plugin |
+| `.claude-plugin/marketplace.json` | Claude Code marketplace, which points to `plugins/claude/` |
+| `.cursor-plugin/plugin.json`, `mcp.json`, `assets/logo.svg` | Cursor plugin |
+| `gemini-extension.json` | Gemini CLI extension |
 | `server.json` | [Official MCP Registry](https://registry.modelcontextprotocol.io) entry `com.abstractapi/mcp` |
 
 ## Support

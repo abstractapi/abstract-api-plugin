@@ -8,7 +8,7 @@
   "plugins": [
     {
       "name": "abstract-api",
-      "source": "./",
+      "source": "./plugins/claude",
       "description": "Check email addresses, phone numbers and IP addresses on your own Abstract API plan: deliverability, carrier and line type, location, VPN and risk signals."
     }
   ]
