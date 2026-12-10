@@ -1,7 +1,7 @@
 {
   "name": "abstract-api",
   "displayName": "Abstract API: Email, Phone & IP",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Check email addresses, phone numbers and IP addresses on your own Abstract API plan: deliverability, carrier and line type, location, VPN and risk signals.",
   "author": {
     "name": "Abstract API",
